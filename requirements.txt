@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+tensorflow
+Pillow
+opencv-python
+numpy
+python-multipart
+python-dotenv

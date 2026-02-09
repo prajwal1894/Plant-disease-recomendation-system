@@ -1,0 +1,30 @@
+# Development and testing dependencies
+# Use this for development only
+# For production: pip install -r requirements.txt
+
+# Core dependencies
+-r requirements.txt
+
+# Development tools
+pytest
+pytest-cov
+black
+flake8
+pylint
+mypy
+
+# API testing
+httpx
+request
+
+# Jupyter for experimentation
+jupyter
+ipython
+
+# Performance profiling
+memory-profiler
+line-profiler
+
+# Documentation
+sphinx
+sphinx-rtd-theme
